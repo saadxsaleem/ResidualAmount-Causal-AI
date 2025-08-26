@@ -1,0 +1,10 @@
+Ranking of Features by Causal Impact on Residual Amount:
+
+Treatment  Avg_Causal_Effect
+2   vehicle_age_months        -281.775398
+6  market_unemployment        -157.406232
+1    lease_term_months          80.007691
+4     market_CPI_index         -36.573362
+5          market_IR10          25.708611
+3                 msrp           0.618827
+0     total_mileage_km          -0.131800

@@ -1,0 +1,14 @@
+# Treatment Effects Analysis Interpretation: Effects on Residual Amount
+
+## Summary of Causal Effects on Residual Amount
+
+| Treatment Variable    | ATE Estimate | Standard Error | 95% CI                  | P-value    | Significant? |
+|--------------------- |-------------:|--------------:|--------------------------|------------|--------------|
+| total_mileage_km     | -0.14        | 0.002         | [-0.14, -0.13]           | < 0.001    | Yes          |
+| lease_term_months    | 205.87       | 73.04         | [62.72, 349.03]          | 0.005      | Yes          |
+| vehicle_age_months   | -284.06      | 34.91         | [-352.48, -215.65]       | < 0.001    | Yes          |
+| msrp                 | 0.58         | 0.004         | [0.57, 0.59]             | < 0.001    | Yes          |
+| market_CPI_index     | -152.89      | 128.37        | [-404.49, 98.72]         | 0.234      | No           |
+| market_IR10          | -1922.29     | 978.66        | [-3840.46, -4.12]        | 0.050      | Yes*         |
+| market_unemployment  | -3998.15     | 912.18        | [-5786.02, -2210.27]     | < 0.001    | Yes          |
+
